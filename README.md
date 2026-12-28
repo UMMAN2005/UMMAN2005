@@ -149,19 +149,19 @@
 
 <p align="center">
   <a href="https://github.com/stats-organization/github-stats-extended">
-    <img src="https://github-stats-extended.vercel.app/api?username=UMMAN2005&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=8" alt="GitHub Stats" />
+    <img src="./profile/stats.svg" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/stats-organization/github-stats-extended">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=UMMAN2005&layout=compact&theme=tokyonight&langs_count=8&border_radius=8" alt="Top Languages" />
+    <img src="./profile/top-langs.svg" alt="Top Languages" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=UMMAN2005&theme=tokyonight&border_radius=8" alt="GitHub Streak Stats" />
+    <img src="./profile/streak.svg" alt="GitHub Streak Stats" />
   </a>
   <a href="https://wakatime.com/@UMMAN2005">
-    <img src="https://github-stats-extended.vercel.app/api/wakatime?username=UMMAN2005&layout=compact&theme=tokyonight&langs_count=8&border_radius=8&custom_title=WakaTime%20Coding%20Activity" alt="WakaTime Coding Activity" />
+    <img src="./profile/wakatime.svg" alt="WakaTime Coding Activity" />
   </a>
 </p>
 
